@@ -1,0 +1,25 @@
+
+**Database Name: hospitalms**
+
+**Developed by OUSSAMA ESSABTI**
+
+
+
+**Admin Login Details**
+
+Username: admin
+Password: admin123
+
+
+**Patient Login Details**
+
+Email: essabti2000@gmail.com
+Password: code1234
+
+
+
+**Doctor Login Details**
+
+Username: goat
+Password: leo1234
+

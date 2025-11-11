@@ -1,0 +1,13 @@
+
+**Database Name: hospitalms**
+
+**Developed by OUSSAMA ESSABTI**
+
+
+
+**Admin Login Details**
+
+Username: admin
+Password: admin123
+
+
